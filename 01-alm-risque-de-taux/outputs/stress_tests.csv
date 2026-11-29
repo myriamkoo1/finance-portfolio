@@ -1,0 +1,10 @@
+scenario,actif_meur,passif_meur,fonds_propres_meur,variation_fp_meur,variation_fp_pct
+Hausse parallèle +100 pb,955.79,848.17,107.62,6.53,6.46
+Baisse parallèle -100 pb,1141.77,1053.11,88.66,-12.42,-12.29
+Hausse parallèle +200 pb,880.31,770.39,109.92,8.83,8.74
+Baisse parallèle -200 pb,1257.51,1189.39,68.12,-32.96,-32.61
+Pentification (court -50 / long +100),970.54,859.19,111.35,10.26,10.15
+Aplatissement (court +100 / long -50),1074.32,982.63,91.69,-9.39,-9.29
+Hausse des taux courts +150 pb,1026.81,929.63,97.18,-3.91,-3.87
+Baisse des taux courts -150 pb,1057.81,952.74,105.07,3.99,3.95
+Choc relatif type Solvabilité II (hausse),939.00,836.26,102.74,1.65,1.63

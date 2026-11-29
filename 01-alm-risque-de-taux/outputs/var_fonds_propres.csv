@@ -1,0 +1,5 @@
+mesure,montant_meur
+VaR 99 % à 1 jour,1.43
+Expected Shortfall 99 % à 1 jour,1.64
+"VaR 99,5 % à 1 an",46.57
+"Expected Shortfall 99,5 % à 1 an",56.79

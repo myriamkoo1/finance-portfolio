@@ -1,0 +1,4 @@
+scenario,nav_return,exit_discount,div_growth,tri_pct,anr_final_p,prix_sortie_p
+Pessimiste,0.050,0.200,0.030,2.475,447.783,358.227
+Central,0.090,0.070,0.060,9.246,545.160,506.999
+Optimiste,0.110,0.000,0.060,12.713,602.464,602.464

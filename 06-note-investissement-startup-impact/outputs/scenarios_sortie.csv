@@ -1,0 +1,4 @@
+scenario,probabilite,ca_2031_keur,multiple_ca,valeur_sortie_keur
+Échec (cession des actifs),0.30,23800.00,0.30,7140.00
+Cas analyste,0.50,23800.00,2.50,59500.00
+Cas fondateurs,0.20,40600.00,3.00,121800.00
